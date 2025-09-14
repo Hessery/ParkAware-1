@@ -244,5 +244,8 @@ admin@parkaware.app</string>
     <string name="unlock_sighting_settings">Unlock Sighting Settings</string>
     <string name="not_now">Not now</string>
     <string name="upgrade">Upgrade to Pro</string>
+    <string name="parking_prompt_title">Parked Your Car?</string>
+    <string name="parking_prompt_body">Set a parking reminder so you don\'t get fined!!</string>
+    <string name="channel_parking_prompts">Notification Parking Prompts</string>
 
 </resources>

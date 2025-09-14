@@ -12,8 +12,13 @@
     <!-- If you decide to support continuous updates while app is in the background, also declare: -->
     <!-- <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" /> -->
 
-    <!-- Notifications (Android 13+) -->
-    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Activity Recognition (for in-vehicle detection) -->
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+
+    <!-- Notifications (Android 13+). Use tools:targetApi=33 to avoid affecting lower APIs -->
+    <uses-permission
+        android:name="android.permission.POST_NOTIFICATIONS"
+        tools:targetApi="33" />
 
     <!-- Foreground service for live location -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
@@ -21,6 +26,7 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
 
     <application
+        android:name=".App"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -53,6 +59,11 @@
         <meta-data
             android:name="com.google.firebase.messaging.default_notification_color"
             android:resource="@color/pa_text_primary" />
+
+        <!-- Activity Recognition receiver for heuristics -->
+        <receiver
+            android:name=".heuristics.ActivityUpdateReceiver"
+            android:exported="false" />
 
         <!-- Launcher Activity -->
         <activity
