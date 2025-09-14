@@ -12,6 +12,25 @@
     <string name="user_profile_title">User Settings</string>
     <string name="reminders_title">Parking Reminders</string>
 
+    <!-- Sightings Settings -->
+    <string name="sighting_settings_title">Notification / Sightings Settings</string>
+    <string name="section_permissions">Permissions</string>
+    <string name="notification_status_label">Notification Status</string>
+    <string name="status_unknown">Unknown</string>
+    <string name="open_system_settings">Open System Settings</string>
+    <string name="section_radius">Sighting Alert Radius</string>
+    <string name="distance_label">Distance:</string>
+    <string name="section_alert_types">Alert Types</string>
+    <string name="alert_officer">Parking Officer / Ranger</string>
+    <string name="alert_chalk">Chalk</string>
+    <string name="alert_fine">Fines</string>
+    <string name="km_fmt">%1$.1f km</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_denied">Denied</string>
+    <string name="status_not_asked">Not Asked</string>
+    <string name="status_provisional">Provisional</string>
+    <string name="status_temporary">Temporary</string>
+
     <!-- Previously empty titles given values so toolbar isn’t blank -->
     <string name="home_title">Home</string>
     <string name="decider_title">Decider</string>
@@ -198,7 +217,6 @@ admin@parkaware.app</string>
     <string name="help_feedback_title">Help and Feedback</string>
     <string name="community_settings_title">Grow the Community</string>
     <string name="parking_reminders_title">Parking Reminders</string>
-    <string name="sighting_settings_title">Sightings Settings</string>
     <string name="action_settings">Settings</string>
     <string name="notif_perm_denied_hint">Notifications Not Enabled</string>
     <string name="location_perm_denied_hint">Location Services Not Enabled</string>
