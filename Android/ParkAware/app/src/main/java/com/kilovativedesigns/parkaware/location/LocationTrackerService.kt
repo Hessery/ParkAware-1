@@ -4,7 +4,6 @@ import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.Service
-import android.content.Context
 import android.content.Intent
 import android.os.Build
 import android.os.IBinder
@@ -31,17 +30,12 @@ class LocationTrackerService : Service() {
         return START_STICKY
     }
 
-    override fun onDestroy() {
-        super.onDestroy()
-        // TODO: stop location updates
-    }
-
     override fun onBind(intent: Intent?): IBinder? = null
 
     // --- Helpers ---
     private fun buildNotification(): Notification {
         val channelId = "location_channel"
-        val mgr = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        val mgr = getSystemService(NOTIFICATION_SERVICE) as NotificationManager
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val channel = NotificationChannel(
                 channelId,

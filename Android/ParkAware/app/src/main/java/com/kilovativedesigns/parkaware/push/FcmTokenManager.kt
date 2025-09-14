@@ -17,7 +17,7 @@ object FcmTokenManager {
 
     /** Fetch device token and store it if a user is signed in. Safe to call anytime. */
     fun storeCurrentTokenIfSignedIn() {
-        val user = FirebaseAuth.getInstance().currentUser ?: run {
+        FirebaseAuth.getInstance().currentUser ?: run {
             Log.d(TAG, "No user; not fetching/saving token.")
             return
         }

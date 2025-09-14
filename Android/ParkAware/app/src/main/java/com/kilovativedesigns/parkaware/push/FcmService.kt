@@ -3,7 +3,6 @@ package com.kilovativedesigns.parkaware.push
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
-import android.content.Context
 import android.content.Intent
 import android.os.Build
 import android.util.Log
@@ -90,7 +89,7 @@ class FcmService : FirebaseMessagingService() {
 
     private fun ensureReportsChannel() {
         if (Build.VERSION.SDK_INT < 26) return
-        val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        val nm = getSystemService(NOTIFICATION_SERVICE) as NotificationManager
         val existing = nm.getNotificationChannel(CHANNEL_REPORTS)
         if (existing != null) return
 

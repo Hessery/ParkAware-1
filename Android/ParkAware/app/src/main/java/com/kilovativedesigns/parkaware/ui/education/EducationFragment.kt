@@ -23,12 +23,12 @@ class EducationFragment : Fragment() {
     )
 
     private val categories = listOf(
-        Category("onStreet",        "On-street Parking",   R.drawable.ic_parking_sign_24),
-        Category("carParks",        "Car Parks",           R.drawable.ic_car_24),
-        Category("schoolZones",     "School Zones",        R.drawable.ic_school_24),
+        Category("onStreet",        "On-street Parking",   R.drawable.ic_car_24),
+        Category("carParks",        "Car Parks",           R.drawable.outline_corporate_fare_24),
+        Category("schoolZones",     "School Zones",        R.drawable.ic_school),
         Category("disabledParking", "Accessible/Disabled", R.drawable.ic_accessible),
-        Category("topFines",        "Top Fines",           R.drawable.ic_money_24),
-        Category("dealWithFines",   "Dealing with Fines",  R.drawable.ic_help)
+        Category("topFines",        "Top Fines",           R.drawable.ic_payments),
+        Category("dealWithFines",   "Help / Dealing with Fines",  R.drawable.ic_help)
     )
 
     override fun onCreateView(
@@ -80,10 +80,5 @@ class EducationFragment : Fragment() {
             holder.lock.visibility = if (item.gated) View.VISIBLE else View.GONE
             holder.itemView.setOnClickListener { onClick(item) }
         }
-    }
-
-    companion object {
-        const val REQUEST_SET_TITLE = "edu:setTitle"
-        const val KEY_TITLE = "title"
     }
 }
